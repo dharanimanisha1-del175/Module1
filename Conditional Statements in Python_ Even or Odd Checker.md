@@ -16,11 +16,11 @@ a = int(input("Enter a number: "))
 
 if a % 2 == 0:
 
-   print("EVEN")
+      print("EVEN")
    
 else:
 
-   print("ODD")
+     print("ODD")
 ## Output
 Test Case 1(Even Number):
 Enter a number: 4
